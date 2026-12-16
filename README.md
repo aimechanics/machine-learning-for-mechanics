@@ -22,9 +22,9 @@
 
 #### Exam
 
-| Date | Time |
-|---|---|
-| 27 Jan 2027 | 15:45–17:45 |
+- *Project section*: send by email (`filippo.masi@inria.fr`) -- **deadline: December 30 2026** 
+- *Project submission*: send by email (`filippo.masi@inria.fr`) -- **deadline: January 21 2027**
+- *Oral exam*: January 27 2027, 15:45–17:45
 
 #### Course format
 
